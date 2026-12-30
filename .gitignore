@@ -1,0 +1,4 @@
+# Never commit private keys
+*.key
+tesla_fleet.key
+*private*.pem
